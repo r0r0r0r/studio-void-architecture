@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>STUDIO VOID | Brutalist & Minimalist Interior Architecture</title>
+  <meta name="description" content="STUDIO VOID is an interior architecture studio transforming raw, monumental concrete voids into warm, minimalist residential spaces.">
+  <link rel="stylesheet" href="index.css">
+</head>
+<body>
+
+  <!-- Fine grid lines overlay for architectural feel -->
+  <div class="grid-overlay">
+    <div></div>
+    <div></div>
+    <div></div>
+    <div></div>
+  </div>
+
+  <!-- Header Navigation -->
+  <header>
+    <a href="#" class="logo">S.V.</a>
+    <nav>
+      <a href="#philosophy">Philosophy</a>
+      <a href="#transformations">Transformations</a>
+      <a href="#studies">Studies</a>
+      <a href="#inquire">Inquire</a>
+    </nav>
+  </header>
+
+  <!-- Hero Landing Section -->
+  <section class="hero">
+    <div class="hero-video-container">
+      <video autoplay muted loop playsinline id="heroVideo">
+        <source src="images/Whisk_u2mir2m2qmn1mjyl1iylzjytymmkrtlzqgzj1cm.mp4" type="video/mp4">
+      </video>
+      <div class="hero-overlay"></div>
+    </div>
+    <div class="hero-content">
+      <span class="mono-tag">[ ESTABLISHED 2026 ]</span>
+      <h1 class="hero-title">STUDIO VOID</h1>
+      <div class="hero-meta">
+        <p class="hero-desc">We transform cold, monumental concrete voids into warm, bespoke, and highly-refined residential architecture.</p>
+        <div class="hero-stats">
+          <span>LAT: <strong>48.8566° N</strong></span>
+          <span>LON: <strong>2.3522° E</strong></span>
+          <span>CONCEPT: <strong>RAW & REFINED</strong></span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Philosophy Section -->
+  <section id="philosophy">
+    <div class="section-header">
+      <span class="mono-tag">[ 01 / PHILOSOPHY ]</span>
+      <p class="section-subtitle">A strict adherence to spatial purity, raw materiality, and warm human scale.</p>
+    </div>
+    <div class="philosophy-grid">
+      <div class="philosophy-text">
+        <h2>We do not decorate.<br>We structure.<br>We sculpt <span>voids</span> into <span>homes</span>.</h2>
+      </div>
+      <div class="philosophy-details">
+        <p>Our philosophy treats space as a singular concrete block. By carving out openings, introducing light tunnels, and overlaying rich, tactile timbers, we create an interior that balances monumental scale with intimate warmth.</p>
+        <p>We work exclusively with raw concrete, natural limestone, untreated oak, and hot-rolled steel. Every connection is detailed to be completely flush, eliminating the generic trimmings of typical modern developments.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Interactive Before/After Transformations Section -->
+  <section id="transformations" class="slider-section">
+    <div class="section-header">
+      <span class="mono-tag">[ 02 / REVEAL ]</span>
+      <h2 class="section-title">THE TRANSFORMATION</h2>
+    </div>
+
+    <!-- The Interactive Slider -->
+    <div class="slider-container" id="sliderContainer">
+      <!-- BEFORE: Concrete shell -->
+      <div class="slider-img slider-before">
+        <img id="beforeImg" src="images/Whisk_1c75800cfcad5f7be1243a78c0cc0174dr.jpeg" alt="Raw concrete interior construction shell">
+        <span class="slider-label label-before">RAW SHELL (BEFORE)</span>
+      </div>
+      <!-- AFTER: Finished living area -->
+      <div class="slider-img slider-after" id="sliderAfter">
+        <img id="afterImg" src="images/after.jpeg" alt="Finished luxurious warm minimalist interior design">
+        <span class="slider-label label-after">STUDIO VOID (AFTER)</span>
+      </div>
+      <!-- Handle -->
+      <div class="slider-handle" id="sliderHandle">↔</div>
+    </div>
+
+    <div class="slider-controls">
+      <div style="display: flex; gap: 1rem;">
+        <button class="slider-btn active" id="btnTrans1" onclick="switchTransformation(1)">PROJECT 01: THE KITCHEN</button>
+        <button class="slider-btn" id="btnTrans2" onclick="switchTransformation(2)">PROJECT 02: THE LOUNGE</button>
+      </div>
+      <div class="slider-btn" style="pointer-events: none; opacity: 0.7;">
+        DRAG THE HANDLE TO WIPE
+      </div>
+    </div>
+  </section>
+
+  <!-- Portfolio cinematic grid (looping videos) -->
+  <section id="studies">
+    <div class="section-header">
+      <span class="mono-tag">[ 03 / SPATIAL STUDIES ]</span>
+      <h2 class="section-title">MATERIALITY & MOTION</h2>
+    </div>
+
+    <div class="portfolio-grid">
+      <!-- Item 1 -->
+      <div class="portfolio-item">
+        <div class="portfolio-media">
+          <video autoplay muted loop playsinline>
+            <source src="images/Whisk_q2nxgtzxijn4ctnm1ymhvgotijyxqtl4gtzj1iy.mp4" type="video/mp4">
+          </video>
+        </div>
+        <div class="portfolio-info">
+          <div class="portfolio-meta">
+            <span class="portfolio-num">S.01</span>
+            <span class="portfolio-name">Chalk Monolith</span>
+          </div>
+          <span class="portfolio-type">Light Study</span>
+        </div>
+      </div>
+
+      <!-- Item 2 -->
+      <div class="portfolio-item">
+        <div class="portfolio-media">
+          <video autoplay muted loop playsinline>
+            <source src="images/Whisk_qdmxazmmn2n3qwom1imwctytqzywqtl5ednx0sn.mp4" type="video/mp4">
+          </video>
+        </div>
+        <div class="portfolio-info">
+          <div class="portfolio-meta">
+            <span class="portfolio-num">S.02</span>
+            <span class="portfolio-name">Concrete Atelier</span>
+          </div>
+          <span class="portfolio-type">Spatial Volume</span>
+        </div>
+      </div>
+
+      <!-- Item 3 -->
+      <div class="portfolio-item">
+        <div class="portfolio-media">
+          <video autoplay muted loop playsinline>
+            <source src="images/Whisk_y2mkrmnxktm1ymy10cnyctotczm5qtlmnzm40sm.mp4" type="video/mp4">
+          </video>
+        </div>
+        <div class="portfolio-info">
+          <div class="portfolio-meta">
+            <span class="portfolio-num">S.03</span>
+            <span class="portfolio-name">Warm Minimalist Villa</span>
+          </div>
+          <span class="portfolio-type">Material Curation</span>
+        </div>
+      </div>
+
+      <!-- Item 4 (Using GIF as an interesting dynamic showcase card) -->
+      <div class="portfolio-item">
+        <div class="portfolio-media">
+          <img src="images/Whisk_qdmxazmmn2n3qwom1imwctytqzywqtl5ednx0sn.gif" alt="Dynamic construction process study">
+        </div>
+        <div class="portfolio-info">
+          <div class="portfolio-meta">
+            <span class="portfolio-num">S.04</span>
+            <span class="portfolio-name">Structural Loop</span>
+          </div>
+          <span class="portfolio-type">Construction Study</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Inquiry Section -->
+  <section id="inquire">
+    <div class="inquiry-grid">
+      <div class="inquiry-info">
+        <div>
+          <span class="mono-tag">[ 04 / ENGAGE ]</span>
+          <h2 class="section-title">START A PROJECT</h2>
+          <p style="color: var(--color-muted); margin-top: 1rem; max-width: 320px;">We accept a limited number of residential commissions per year to ensure absolute detailing.</p>
+        </div>
+        <div>
+          <a href="mailto:hello@studiovoid.com" class="big-email">INQUIRE@STUDIOVOID.COM</a>
+          <p style="color: var(--color-muted);">PARIS / COPENHAGEN / TOKYO</p>
+        </div>
+      </div>
+
+      <form class="inquiry-form" onsubmit="event.preventDefault(); alert('Inquiry sent. Our architectural team will reach out.');">
+        <div class="form-group">
+          <label for="name">Your Name</label>
+          <input type="text" id="name" required placeholder="e.g. Alexander Mercer">
+        </div>
+        <div class="form-group">
+          <label for="email">Email Address</label>
+          <input type="email" id="email" required placeholder="e.g. alex@mercer.co">
+        </div>
+        <div class="form-group">
+          <label for="project-type">Project Scale</label>
+          <select id="project-type">
+            <option value="residential">Residential Villa (Full Transformation)</option>
+            <option value="apartment">Bespoke Apartment (Interior Architecture)</option>
+            <option value="commercial">Commercial / Gallery Space</option>
+          </select>
+        </div>
+        <div class="form-group">
+          <label for="message">Project Scope & Location</label>
+          <textarea id="message" rows="3" placeholder="Tell us about the raw space, coordinates, and timing..."></textarea>
+        </div>
+        <button type="submit" class="submit-btn">SEND INQUIRY</button>
+      </form>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <span>&copy; 2026 STUDIO VOID. ALL RIGHTS RESERVED.</span>
+    <span>DESIGNED FOR SPATIAL PURITY.</span>
+    <a href="#">BACK TO TOP ↑</a>
+  </footer>
+
+  <script src="index.js"></script>
+</body>
+</html>
